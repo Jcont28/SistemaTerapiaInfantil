@@ -1,0 +1,13 @@
+# Secretos y configuracion local
+.env
+.env.*
+!.env.example
+
+# Maven / Java
+target/
+*.class
+
+# Logs y archivos temporales
+*.log
+.DS_Store
+Thumbs.db
